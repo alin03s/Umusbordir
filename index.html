@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umus Bordir - Jasa Bordir Profesional & Berkualitas</title>
+    <meta name="description" content="Umus Bordir menyediakan jasa bordir komputer, bordir logo, bordir pakaian, dan kebutuhan konveksi bordir lainnya dengan hasil rapi dan berkualitas.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS - Animate On Scroll Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            overflow-x: hidden;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px) scale(1.02);
+        }
+        
+        .product-image {
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .product-card:hover .product-image {
+            transform: scale(1.1);
+        }
+        
+        .advantage-item {
+            transition: all 0.3s ease;
+        }
+        
+        .advantage-item:hover {
+            transform: translateX(10px);
+        }
+        
+        .whatsapp-btn {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .whatsapp-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .whatsapp-btn:active::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+        }
+        
+        .hero-content {
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-btn {
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+        
+        .section-divider {
+            background: linear-gradient(90deg, transparent, rgba(251, 191, 36, 0.3), transparent);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0" style="background-image: url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23fbbf24\" fill-opacity=\"1\"%3E%3Cpath d=\"M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center hero-content">
+                <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold mb-6">
+                    <span class="gradient-text">Umus Bordir</span>
+                </h1>
+                <p class="text-2xl sm:text-3xl md:text-4xl font-semibold mb-4 text-gray-200">
+                    Jasa Bordir Profesional & Berkualitas
+                </p>
+                <p class="text-lg sm:text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto mb-8 leading-relaxed">
+                    Solusi terpercaya untuk kebutuhan bordir komputer, bordir logo, bordir pakaian, dan berbagai kebutuhan konveksi bordir dengan hasil rapi dan berkualitas tinggi.
+                </p>
+                <a href="#" data-wa-number="6285320302203" class="inline-block whatsapp-btn bg-green-500 hover:bg-green-600 text-white font-semibold py-4 px-8 rounded-full text-lg shadow-lg hero-btn">
+                    <span class="flex items-center justify-center gap-2">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                        </svg>
+                        Pesan Sekarang
+                    </span>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+    
+    <!-- About Us Section -->
+    <section class="py-20 bg-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-4">
+                    <span class="gradient-text">Tentang Kami</span>
+                </h2>
+                <div class="section-divider h-1 w-24 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                <p class="text-lg sm:text-xl text-gray-300 leading-relaxed text-center">
+                    <strong class="text-yellow-400">Umus Bordir</strong> adalah jasa bordir profesional yang telah berpengalaman dalam melayani berbagai kebutuhan bordir dan konveksi. Kami mengkhususkan diri dalam <strong class="text-yellow-400">bordir komputer</strong>, <strong class="text-yellow-400">bordir logo</strong>, <strong class="text-yellow-400">bordir pakaian</strong>, dan berbagai kebutuhan konveksi bordir lainnya.
+                </p>
+                <p class="text-lg sm:text-xl text-gray-300 leading-relaxed text-center mt-6">
+                    Dengan teknologi bordir modern dan tim yang berpengalaman, kami berkomitmen memberikan hasil bordir yang rapi, berkualitas tinggi, dan sesuai dengan kebutuhan Anda. Kami melayani berbagai kebutuhan mulai dari seragam perusahaan, komunitas, hingga kebutuhan UMKM.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Products Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-4">
+                    <span class="gradient-text">Hasil Bordir Kami</span>
+                </h2>
+                <div class="section-divider h-1 w-24 mx-auto mt-4"></div>
+                <p class="text-gray-400 mt-6 text-lg">Lihat beberapa hasil karya bordir profesional kami</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="product-card" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl">
+                        <div class="overflow-hidden h-64">
+                            <img src="1.jpeg" alt="Hasil Bordir 1" class="product-image w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-yellow-400 mb-2">Bordir Logo</h3>
+                            <p class="text-gray-400">Hasil bordir logo dengan detail yang rapi dan presisi tinggi</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl">
+                        <div class="overflow-hidden h-64">
+                            <img src="2.jpeg" alt="Hasil Bordir 2" class="product-image w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-yellow-400 mb-2">Bordir Pakaian</h3>
+                            <p class="text-gray-400">Bordir pada berbagai jenis pakaian dengan kualitas premium</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl">
+                        <div class="overflow-hidden h-64">
+                            <img src="3.jpeg" alt="Hasil Bordir 3" class="product-image w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-yellow-400 mb-2">Bordir Custom</h3>
+                            <p class="text-gray-400">Desain bordir custom sesuai kebutuhan dan keinginan Anda</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Advantages Section -->
+    <section class="py-20 bg-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-4">
+                    <span class="gradient-text">Keunggulan Kami</span>
+                </h2>
+                <div class="section-divider h-1 w-24 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="advantage-item bg-gray-900 p-6 rounded-lg shadow-lg" data-aos="fade-right" data-aos-delay="0">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-yellow-400 bg-opacity-20 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2 text-yellow-400">Hasil Rapi</h3>
+                            <p class="text-gray-400">Bordir dengan presisi tinggi dan hasil yang rapi serta berkualitas</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="advantage-item bg-gray-900 p-6 rounded-lg shadow-lg" data-aos="fade-right" data-aos-delay="100">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-yellow-400 bg-opacity-20 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2 text-yellow-400">Bisa Custom Desain</h3>
+                            <p class="text-gray-400">Menerima desain custom sesuai kebutuhan dan keinginan Anda</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="advantage-item bg-gray-900 p-6 rounded-lg shadow-lg" data-aos="fade-right" data-aos-delay="200">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-yellow-400 bg-opacity-20 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2 text-yellow-400">Cocok untuk Seragam</h3>
+                            <p class="text-gray-400">Spesialis bordir seragam perusahaan dengan kualitas konsisten</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="advantage-item bg-gray-900 p-6 rounded-lg shadow-lg" data-aos="fade-right" data-aos-delay="300">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-yellow-400 bg-opacity-20 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2 text-yellow-400">Untuk Komunitas</h3>
+                            <p class="text-gray-400">Melayani kebutuhan bordir untuk komunitas dan organisasi</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="advantage-item bg-gray-900 p-6 rounded-lg shadow-lg" data-aos="fade-right" data-aos-delay="400">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-yellow-400 bg-opacity-20 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2 text-yellow-400">Untuk UMKM</h3>
+                            <p class="text-gray-400">Harga terjangkau dan berkualitas untuk mendukung usaha Anda</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="advantage-item bg-gray-900 p-6 rounded-lg shadow-lg" data-aos="fade-right" data-aos-delay="500">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-yellow-400 bg-opacity-20 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2 text-yellow-400">Proses Cepat</h3>
+                            <p class="text-gray-400">Pengerjaan cepat tanpa mengorbankan kualitas hasil bordir</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0" style="background-image: url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23fbbf24\" fill-opacity=\"1\"%3E%3Cpath d=\"M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-4xl mx-auto" data-aos="zoom-in">
+                <h2 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-6">
+                    <span class="gradient-text">Siap Memulai Proyek Bordir Anda?</span>
+                </h2>
+                <p class="text-xl sm:text-2xl text-gray-300 mb-10 leading-relaxed">
+                    Hubungi kami sekarang melalui WhatsApp untuk konsultasi gratis dan penawaran harga terbaik. Tim kami siap membantu mewujudkan kebutuhan bordir Anda dengan hasil yang memuaskan.
+                </p>
+                <a href="#" data-wa-number="6285320302203" class="inline-block whatsapp-btn bg-green-500 hover:bg-green-600 text-white font-bold py-5 px-10 rounded-full text-xl shadow-2xl transform transition-all duration-300">
+                    <span class="flex items-center justify-center gap-3">
+                        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                        </svg>
+                        Hubungi via WhatsApp
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact & Address Section -->
+    <section class="py-20 bg-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-4">
+                    <span class="gradient-text">Kontak & Lokasi</span>
+                </h2>
+                <div class="section-divider h-1 w-24 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8" data-aos="fade-up" data-aos-delay="100">
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg">
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="bg-yellow-400 bg-opacity-20 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2 text-yellow-400">WhatsApp</h3>
+                            <a href="#" data-wa-number="6285320302203" class="text-gray-300 hover:text-yellow-400 transition-colors">
+                                0853-2030-2203
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-yellow-400 bg-opacity-20 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2 text-yellow-400">Alamat</h3>
+                            <p class="text-gray-300 leading-relaxed">
+                                Dusun Tamansari RT 01 RW 07<br>
+                                Desa Mandalahayu<br>
+                                Kecamatan Salopa<br>
+                                Kabupaten Tasikmalaya
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <p class="text-gray-400 mb-2">
+                    &copy; 2024 <span class="text-yellow-400 font-semibold">Umus Bordir</span>. All rights reserved.
+                </p>
+                <p class="text-gray-500 text-sm">
+                    Jasa Bordir Profesional & Berkualitas
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script>
+        // WhatsApp message template
+        const whatsappMessage = `Halo Umus Bordir! Saya tertarik untuk memesan jasa bordir.
+
+*Informasi Pemesanan:*
+• Nama: 
+• Jenis Bordir: (Logo/Pakaian/Custom)
+• Jumlah: 
+• Ukuran/Desain: 
+• Deadline: 
+
+Mohon info harga dan estimasi pengerjaan. Terima kasih!`;
+
+        // Setup WhatsApp links with template message
+        document.querySelectorAll('[data-wa-number]').forEach(link => {
+            const phoneNumber = link.getAttribute('data-wa-number');
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            link.href = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            link.target = '_blank';
+        });
+        
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Add ripple effect to WhatsApp buttons
+        document.querySelectorAll('.whatsapp-btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.classList.add('ripple');
+                
+                this.appendChild(ripple);
+                
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+        
+        // Add parallax effect to hero section
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('section');
+            if (hero) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+        
+        // Add intersection observer for fade-in animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all product cards for additional animations
+        document.querySelectorAll('.product-card').forEach(card => {
+            observer.observe(card);
+        });
+        
+        // Add loading animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            setTimeout(() => {
+                document.body.style.transition = 'opacity 0.5s';
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+    
+    <style>
+        .ripple {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.6);
+            transform: scale(0);
+            animation: ripple-animation 0.6s ease-out;
+            pointer-events: none;
+        }
+        
+        @keyframes ripple-animation {
+            to {
+                transform: scale(4);
+                opacity: 0;
+            }
+        }
+    </style>
+</body>
+</html>
